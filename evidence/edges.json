@@ -1,0 +1,72 @@
+[
+  {
+    "name": "R03 · 提早 10 步被忽略",
+    "pass": true,
+    "tick": 61,
+    "phase": "cling",
+    "h": 100,
+    "jumps": 1,
+    "anchor": 0,
+    "falls": 0
+  },
+  {
+    "name": "R03 · 提早 9 步在贴墙后起跳",
+    "pass": true,
+    "tick": 61,
+    "phase": "air",
+    "h": 103.5513888888889,
+    "jumps": 2,
+    "anchor": 0,
+    "falls": 0
+  },
+  {
+    "name": "R04 · 36 步贴墙，第 37 步滑落",
+    "pass": true,
+    "tick": 97,
+    "phase": "slide",
+    "h": 99.96666666666667,
+    "jumps": 1,
+    "anchor": 0,
+    "falls": 0
+  },
+  {
+    "name": "R04 · 滑落后回到 80 米存档，金晶保留",
+    "pass": true,
+    "tick": 1155,
+    "phase": "rest",
+    "h": 800,
+    "jumps": 11,
+    "anchor": 800,
+    "falls": 1
+  },
+  {
+    "name": "R04 · 右墙红刺，受伤锁定，复活后可继续",
+    "pass": true,
+    "tick": 639,
+    "phase": "cling",
+    "h": 100,
+    "jumps": 6,
+    "anchor": 0,
+    "falls": 1
+  },
+  {
+    "name": "R05 · 160 米存档复活",
+    "pass": true,
+    "tick": 1320,
+    "phase": "rest",
+    "h": 1600,
+    "jumps": 17,
+    "anchor": 1600,
+    "falls": 1
+  },
+  {
+    "name": "R05–R06 · 交替输入间隔 60–96 步仍可通关",
+    "pass": true,
+    "tick": 1842,
+    "phase": "won",
+    "h": 2400,
+    "jumps": 24,
+    "anchor": 1600,
+    "falls": 0
+  }
+]

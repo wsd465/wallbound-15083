@@ -1,0 +1,256 @@
+{
+  "browser": "159.0.8154.108",
+  "input": "Chrome / real-time keyboard + emulated touch",
+  "samples": [
+    {
+      "jump": 1,
+      "h": 100,
+      "wall": 1,
+      "phase": "cling",
+      "elapsed": 60,
+      "anchor": 0,
+      "crystals": 1,
+      "falls": 0
+    },
+    {
+      "jump": 2,
+      "h": 200,
+      "wall": -1,
+      "phase": "cling",
+      "elapsed": 120,
+      "anchor": 0,
+      "crystals": 1,
+      "falls": 0
+    },
+    {
+      "jump": 3,
+      "h": 300,
+      "wall": 1,
+      "phase": "cling",
+      "elapsed": 180,
+      "anchor": 0,
+      "crystals": 2,
+      "falls": 0
+    },
+    {
+      "jump": 4,
+      "h": 400,
+      "wall": -1,
+      "phase": "cling",
+      "elapsed": 240,
+      "anchor": 0,
+      "crystals": 2,
+      "falls": 0
+    },
+    {
+      "jump": 5,
+      "h": 500,
+      "wall": 1,
+      "phase": "cling",
+      "elapsed": 300,
+      "anchor": 0,
+      "crystals": 3,
+      "falls": 0
+    },
+    {
+      "jump": 6,
+      "h": 600,
+      "wall": -1,
+      "phase": "cling",
+      "elapsed": 360,
+      "anchor": 0,
+      "crystals": 3,
+      "falls": 0
+    },
+    {
+      "jump": 7,
+      "h": 700,
+      "wall": 1,
+      "phase": "cling",
+      "elapsed": 420,
+      "anchor": 0,
+      "crystals": 4,
+      "falls": 0
+    },
+    {
+      "jump": 8,
+      "h": 800,
+      "wall": -1,
+      "phase": "cling",
+      "elapsed": 480,
+      "anchor": 800,
+      "crystals": 4,
+      "falls": 0
+    },
+    {
+      "jump": 9,
+      "h": 900,
+      "wall": 1,
+      "phase": "cling",
+      "elapsed": 558,
+      "anchor": 800,
+      "crystals": 5,
+      "falls": 0
+    },
+    {
+      "jump": 10,
+      "h": 1000,
+      "wall": -1,
+      "phase": "cling",
+      "elapsed": 618,
+      "anchor": 800,
+      "crystals": 5,
+      "falls": 0
+    },
+    {
+      "jump": 11,
+      "h": 1100,
+      "wall": 1,
+      "phase": "cling",
+      "elapsed": 678,
+      "anchor": 800,
+      "crystals": 6,
+      "falls": 0
+    },
+    {
+      "jump": 12,
+      "h": 1200,
+      "wall": -1,
+      "phase": "cling",
+      "elapsed": 738,
+      "anchor": 800,
+      "crystals": 6,
+      "falls": 0
+    },
+    {
+      "jump": 13,
+      "h": 1300,
+      "wall": 1,
+      "phase": "cling",
+      "elapsed": 798,
+      "anchor": 800,
+      "crystals": 7,
+      "falls": 0
+    },
+    {
+      "jump": 14,
+      "h": 1400,
+      "wall": -1,
+      "phase": "cling",
+      "elapsed": 858,
+      "anchor": 800,
+      "crystals": 7,
+      "falls": 0
+    },
+    {
+      "jump": 15,
+      "h": 1500,
+      "wall": 1,
+      "phase": "cling",
+      "elapsed": 918,
+      "anchor": 800,
+      "crystals": 8,
+      "falls": 0
+    },
+    {
+      "jump": 16,
+      "h": 1600,
+      "wall": -1,
+      "phase": "cling",
+      "elapsed": 978,
+      "anchor": 1600,
+      "crystals": 8,
+      "falls": 0
+    },
+    {
+      "jump": 17,
+      "h": 1700,
+      "wall": 1,
+      "phase": "cling",
+      "elapsed": 1056,
+      "anchor": 1600,
+      "crystals": 9,
+      "falls": 0
+    },
+    {
+      "jump": 18,
+      "h": 1800,
+      "wall": -1,
+      "phase": "cling",
+      "elapsed": 1116,
+      "anchor": 1600,
+      "crystals": 9,
+      "falls": 0
+    },
+    {
+      "jump": 19,
+      "h": 1900,
+      "wall": 1,
+      "phase": "cling",
+      "elapsed": 1176,
+      "anchor": 1600,
+      "crystals": 10,
+      "falls": 0
+    },
+    {
+      "jump": 20,
+      "h": 2000,
+      "wall": -1,
+      "phase": "cling",
+      "elapsed": 1236,
+      "anchor": 1600,
+      "crystals": 10,
+      "falls": 0
+    },
+    {
+      "jump": 21,
+      "h": 2100,
+      "wall": 1,
+      "phase": "cling",
+      "elapsed": 1296,
+      "anchor": 1600,
+      "crystals": 11,
+      "falls": 0
+    },
+    {
+      "jump": 22,
+      "h": 2200,
+      "wall": -1,
+      "phase": "cling",
+      "elapsed": 1356,
+      "anchor": 1600,
+      "crystals": 11,
+      "falls": 0
+    },
+    {
+      "jump": 23,
+      "h": 2300,
+      "wall": 1,
+      "phase": "cling",
+      "elapsed": 1416,
+      "anchor": 1600,
+      "crystals": 12,
+      "falls": 0
+    },
+    {
+      "jump": 24,
+      "h": 2400,
+      "wall": -1,
+      "phase": "won",
+      "elapsed": 1492,
+      "anchor": 1600,
+      "crystals": 12,
+      "falls": 0
+    }
+  ],
+  "controls": {
+    "touchStart": true,
+    "pauseFreeze": true,
+    "mute": true,
+    "holdWithoutRepeat": true,
+    "fallRecovery": true,
+    "touchRestart": true
+  },
+  "externalRequests": [],
+  "errors": []
+}
